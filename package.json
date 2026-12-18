@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "node index.js",
-    "dev": "nodemon index.js"
+    "dev": "nodemon index.js",
+    "seed": "node src/seed.js"
   },
   "keywords": ["caresync", "telehealth", "express", "mongodb"],
   "author": "Umme Ayman Atika Khatun",
